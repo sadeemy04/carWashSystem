@@ -1,0 +1,36 @@
+                   car wash system                
+--------------------------------------------------
+AfnanAhmed		  REGISTER in main queue  	requested service:Wash
+BilalOmer		  REGISTER in main queue  	requested service:Polish
+AliSaad		  REGISTER in main queue  	requested service:Polish
+AfnanAhmed		  want wash car service with bill num:1
+AzzamAbrar		  REGISTER in main queue  	requested service:Wash
+BilalOmer		  want polish car service with bill num:2
+AnasSaleh		  REGISTER in main queue  	requested service:Wash
+SaeedGamal		  REGISTER in main queue  	requested service:Polish
+AbdullahYahya		  REGISTER in main queue  	requested service:Polish
+AliSaad		  want polish car service with bill num:3
+YousefAhmed		  REGISTER in main queue  	requested service:Wash
+IbrahemHamad		  REGISTER in main queue  	requested service:Wash
+FahadObaid		  REGISTER in main queue  	requested service:Wash
+AmmarHassan		  REGISTER in main queue  	requested service:Polish
+AzzamAbrar		  want wash car service with bill num:4
+MohammedShaoib		  REGISTER in main queue  	requested service:Polish
+IyadAhmed		  REGISTER in main queue  	requested service:Wash
+NoorTahir		  REGISTER in main queue  	requested service:Polish
+FadiSaif		  REGISTER in main queue  	requested service:Polish
+AnasSaleh		  want wash car service with bill num:5
+SaeedGamal		  want polish car service with bill num:6
+AbdullahYahya		  want polish car service with bill num:7
+YousefAhmed		  want wash car service with bill num:8
+IbrahemHamad		  want wash car service with bill num:9
+FahadObaid		  want wash car service with bill num:10
+AmmarHassan		  want polish car service with bill num:11
+MohammedShaoib		  want polish car service with bill num:12
+IyadAhmed		  want wash car service with bill num:13
+NoorTahir		  want polish car service with bill num:14
+FadiSaif		  want polish car service with bill num:15
+Total Polish Requests were:8
+Total Wash Requests were:7
+The total number of customers served today: 15 with bill numbers:
+15, 14, 12, 11, 7, 6, 3, 2, 13, 10, 9, 8, 5, 4, 1, 
